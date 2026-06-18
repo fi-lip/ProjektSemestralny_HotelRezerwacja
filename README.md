@@ -21,7 +21,7 @@ Aplikacja konsolowa napisana w jezyku C#, sluzaca do zarzadzania rezerwacjami po
 
 ### Wymagania wstepne
 
-- Zainstalowane srodowisko .NET SDK (wersja 6.0 lub nowsza).
+- Zainstalowane srodowisko .NET SDK (wersja 10.0 lub nowsza).
 
 ### Uruchomienie programu
 
