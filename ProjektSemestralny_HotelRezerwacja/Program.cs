@@ -34,7 +34,7 @@ namespace ProjektSemestralny_HotelRezerwacja
 
             public Hotel()
             {
-                for (int i = 1; i <= 5; i++)
+                for (int i = 1; i <= 20; i++)
                 {
                     Pokoje.Add(new Pokoj { Numer = i });
                 }
@@ -177,6 +177,7 @@ namespace ProjektSemestralny_HotelRezerwacja
                         {
                             break;
                         }
+                        break;
                     }
                 }
                 else if (menuglowne == 2)
